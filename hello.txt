@@ -1,1 +1,3 @@
-Hello git!
+
+Изменено в master
+not bye git again hello!
